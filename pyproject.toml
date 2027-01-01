@@ -18,6 +18,9 @@ dev = [
     "ruff>=0.6",
 ]
 
+[project.scripts]
+feature-data = "feature_platform.cli:main"
+
 [build-system]
 requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
