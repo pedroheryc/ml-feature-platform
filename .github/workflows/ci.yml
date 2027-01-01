@@ -24,3 +24,8 @@ jobs:
           uv run --no-sync ruff format --check .
       - name: Test
         run: uv run --no-sync pytest
+      - name: Apply the Feast repo from a clean clone
+        run: |
+          uv run --no-sync feature-data
+          uv run --no-sync feast -c feature_repo apply
+          uv run --no-sync feast -c feature_repo feature-views list
